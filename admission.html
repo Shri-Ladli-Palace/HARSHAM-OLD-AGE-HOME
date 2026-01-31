@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admission Form</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/form.js"></script>
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="admission.html">Admission</a>
+<a href="reviews.html">Reviews</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+<h2>प्रवेश फॉर्म</h2>
+<form action="https://formsubmit.co/harshamoldagehome@gmail.com" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_captcha" value="false">
+
+<input type="text" name="नाम" placeholder="नाम" required>
+<input type="number" name="उम्र" placeholder="उम्र" required>
+<select name="लिंग" required>
+<option>पुरुष</option>
+<option>महिला</option>
+</select>
+<textarea name="बीमारी" placeholder="स्वास्थ्य/बीमारी विवरण"></textarea>
+<textarea name="पता" placeholder="पूरा पता"></textarea>
+<input type="file" name="आधार" required>
+<input type="tel" name="फोन" placeholder="फोन नंबर" required>
+
+<button type="submit">Submit</button>
+</form>
+</section>
+
+</body>
+</html>

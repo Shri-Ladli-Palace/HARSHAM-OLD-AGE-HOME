@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reviews</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/main.js"></script>
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="admission.html">Admission</a>
+<a href="reviews.html">Reviews</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+<h2>वीडियो समीक्षा</h2>
+<video controls>
+<source src="assets/videos/review.mp4" type="video/mp4">
+</video>
+</section>
+
+<section>
+<h2>लिखित समीक्षा</h2>
+<div id="reviewBox"></div>
+<input id="rName" placeholder="नाम">
+<textarea id="rText" placeholder="अपनी राय"></textarea>
+<button onclick="addReview()">Add Review</button>
+</section>
+
+</body>
+</html>

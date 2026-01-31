@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HARSHAM OLD AGE HOME</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/lang.js"></script>
+<script defer src="js/main.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="admission.html">Admission</a>
+  <a href="reviews.html">Reviews</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- HERO SECTION -->
+<header class="hero">
+  <div class="hero-overlay">
+    <h1>HARSHAM OLD AGE HOME</h1>
+    <p id="tagline">वरिष्ठ नागरिकों के लिए सुरक्षित और प्रेमपूर्ण आश्रय</p>
+    <div class="lang-btns">
+      <button onclick="setLang('hi')">हिंदी</button>
+      <button onclick="setLang('en')">English</button>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT PREVIEW -->
+<section>
+<h2>हमारे बारे में</h2>
+<p id="aboutText">हम बुज़ुर्गों को सम्मान, सुरक्षा और शांति प्रदान करते हैं।</p>
+</section>
+
+<!-- GALLERY PREVIEW -->
+<section>
+<h2>हमारी झलकियाँ</h2>
+<div class="gallery">
+  <img src="assets/images/outdoor-building.jpg" alt="Building">
+  <img src="assets/images/outdoor-nature.jpg" alt="Nature">
+  <img src="assets/images/garden.jpg" alt="Garden">
+  <img src="assets/images/flowers.jpg" alt="Flowers">
+  <img src="assets/images/food-thali.jpg" alt="Food Thali">
+  <img src="assets/images/temple.jpg" alt="Temple">
+</div>
+</section>
+
+<!-- VIDEO REVIEW -->
+<section>
+<h2>वीडियो समीक्षा</h2>
+<video controls>
+  <source src="assets/videos/review.mp4" type="video/mp4">
+</video>
+</section>
+
+<!-- QUICK FORM PREVIEW -->
+<section>
+<h2>Admission Form</h2>
+<p>पूरा विवरण के लिए <a href="admission.html">यहां फॉर्म भरें</a></p>
+</section>
+
+<!-- REVIEW PREVIEW -->
+<section>
+<h2>लिखित समीक्षा</h2>
+<div id="reviewBox"></div>
+<input id="rName" placeholder="नाम">
+<textarea id="rText" placeholder="अपनी राय"></textarea>
+<button onclick="addReview()">Add Review</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>📍 Vill. Rodo Phend, P.O. Dharampur, Teh. Kasauli, Himachal Pradesh – 173209</p>
+<p>📞 070181 45764 | ✉ harshamoldagehome@gmail.com</p>
+</footer>
+
+</body>
+</html>
