@@ -1,0 +1,274 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+  }
+  
+  header {
+    background: #1f3c88;
+    color: white;
+    padding: 30px;
+    text-align: center;
+  }
+  
+  section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+    gap: 12px;
+  }
+  
+  .gallery img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  video {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+  }
+  
+  button {
+    background: #1f3c88;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+  }
+  
+  #reviews .review {
+    background: white;
+    padding: 12px;
+    margin: 10px 0;
+    border-left: 5px solid #1f3c88;
+  }
+  
+  footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+  /* =========================
+   GLOBAL STYLING
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #222;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+nav {
+    background-color: #7b2cbf;
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+header.hero {
+    position: relative;
+    background: url("../assets/images/outdoor-building.jpg") center/cover no-repeat;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+header.hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+header.hero .hero-overlay {
+    position: relative;
+    z-index: 2;
+}
+
+header.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+header.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+header.hero .lang-btns button {
+    padding: 10px 20px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ffd700;
+    color: #7b2cbf;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+header.hero .lang-btns button:hover {
+    background-color: #fff;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+section {
+    background-color: white;
+    margin: 30px auto;
+    padding: 25px;
+    max-width: 1000px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #5a189a;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+section p, section ul {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* =========================
+   FORMS
+========================= */
+input, textarea, select, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    background-color: #5a189a;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #3c096c;
+}
+
+/* =========================
+   REVIEW SECTION
+========================= */
+#reviewBox {
+    margin-top: 15px;
+}
+
+.review {
+    border-bottom: 1px solid #ddd;
+    padding: 12px 0;
+}
+
+/* =========================
+   VIDEO
+========================= */
+video {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* =========================
+   GALLERY
+========================= */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    background-color: #7b2cbf;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media screen and (max-width:768px){
+header.hero h1 { font-size:36px; }
+header.hero p { font-size:18px; }
+nav a { font-size:14px; margin:0 8px; }
+}
